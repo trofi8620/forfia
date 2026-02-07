@@ -1,0 +1,32 @@
+.container{
+    font-family: "Just Me Again Down Here", cursive;
+text-align:center;
+}
+.container h1{
+    color:rgb(245, 74, 145);
+}
+
+body{
+    background-image:url('https://i.pinimg.com/1200x/c5/45/b9/c545b9a0b132b339c118d8e2e4ef3934.jpg');
+    background-repeat:no-repeat;
+    background-size:100%;
+}
+
+button{
+    color:rgb(245, 74, 145);
+    background-color:rgb(243, 218, 229);
+    border-radius: 20px;
+    width:50%;
+    border:solid 0px black;
+}
+
+button:hover{
+    color:rgb(243, 218, 229);
+    background-color:rgb(162, 108, 132);
+}
+
+#ps{
+    display:grid;
+    text-align: center;
+   
+}
