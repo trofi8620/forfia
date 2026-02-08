@@ -30,14 +30,3 @@ button:hover{
     text-align: center;
    color:rgb(245, 74, 145);
 }
-
-#gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  
-}
-
-#gallery img {
-  width: 100%;
-  height: auto;
-}
